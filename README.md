@@ -1,5 +1,9 @@
 # WinBox 4.5.20261103 Download for Windows — RouterOS Manager
 
+![version](https://img.shields.io/badge/version-4.5.20261103-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-20.6_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 WinBox is the native administration client for MikroTik RouterOS and the quickest way into a router that has no usable address yet. It connects over TCP 8291 with TLS, or at layer 2 by MAC address when the router sits on the same broadcast domain, which is how a factory-fresh device gets its first configuration. The window mirrors the whole RouterOS menu tree — interfaces, bridges, IP, firewall, queues, routing, wireless, system, tools, files and the terminal — so anything the CLI can do is a few clicks away. Traffic monitors, Torch per-interface throughput, Safe Mode and a session log come with it. It ships as one portable executable: no installer, no service, no tray agent.
 
 <p align="center">
@@ -15,14 +19,6 @@ WinBox is the native administration client for MikroTik RouterOS and the quickes
 | **Architecture** | x86 (portable) |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Freeware |
-
-## Download
-
-| Package | Link |
-|---|---|
-| **WinBox** | [Download](https://mikrotik.com/download) |
-
-The link opens the download page, where the current build sits at the top. Release assets in this repository carry the SHA256SUMS file for that build.
 
 ## Works with
 
