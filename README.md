@@ -7,7 +7,7 @@
 WinBox is the native administration client for MikroTik RouterOS and the quickest way into a router that has no usable address yet. It connects over TCP 8291 with TLS, or at layer 2 by MAC address when the router sits on the same broadcast domain, which is how a factory-fresh device gets its first configuration. The window mirrors the whole RouterOS menu tree — interfaces, bridges, IP, firewall, queues, routing, wireless, system, tools, files and the terminal — so anything the CLI can do is a few clicks away. Traffic monitors, Torch per-interface throughput, Safe Mode and a session log come with it. It ships as one portable executable: no installer, no service, no tray agent.
 
 <p align="center">
-  <a href="https://mikrotik.com/download">
+  <a href="https://github.com/winmigr/WinBox/releases/tag/v4.5.20261103">
     <img src="https://img.shields.io/badge/DOWNLOAD-WinBox-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download WinBox">
   </a>
 </p>
